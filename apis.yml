@@ -1,0 +1,29 @@
+aid: ssogen-ai
+name: SSOGEN
+description: 'SSOGEN is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/ssogen-ai/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-20'
+modified: '2026-12-20'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://ssogen.ai/
+- type: Documentation
+  url: https://ssogen.ai/docs/operations/automation-api/
+x-submission-notes: 'SSOGEN Corporation provides enterprise identity and access management solutions for
+  people, applications and AI agents.  We would like to list our Automation API, SCIM 2.0 and OpenID Connect
+  interfaces.  Automation API: https://ssogen.ai/docs/operations/automation-api/  SCIM API '
+x-submission-probe: 2026-12-20 root 200, invented path 404, docs 200
